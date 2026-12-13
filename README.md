@@ -1,6 +1,6 @@
 # PCC
 
-[![Audited checks](https://github.com/ceedot-rock/lbr1/actions/workflows/audited-checks.yml/badge.svg)](https://github.com/ceedot-rock/lbr1/actions/workflows/audited-checks.yml) [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
+[![Audited checks](https://github.com/Slid-Phi-Labs/lbr1/actions/workflows/audited-checks.yml/badge.svg)](https://github.com/Slid-Phi-Labs/lbr1/actions/workflows/audited-checks.yml) [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 
 **PCC** — Ptaszenski Computational Codec. Slid Phi Labs. Dual-licensed AGPL-3.0-or-later OR Commercial. Public source. Signing keys stay operator-only.
 
@@ -25,7 +25,7 @@ Raw 211,938,580.
 Zeros flagship: 40,000 B → **8 B** T_ZERO DECODE_OK.
 
 ```
-git clone --recurse-submodules https://github.com/ceedot-rock/lbr1.git
+git clone --recurse-submodules https://github.com/Slid-Phi-Labs/lbr1.git
 cd lbr1
 cargo build --release -p splb --bin lb
 ./target/release/lb pcc FILE [OUT]
